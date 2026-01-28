@@ -1,0 +1,15 @@
+Project Name: Sample Git Upload
+
+Description:
+This is a simple text file created to test uploading files to a Git repository.
+
+Author:
+Nandika Kaweesha
+
+Purpose:
+- Learn basic Git commands
+- Practice committing and pushing files
+- Verify GitHub repository setup
+
+Date:
+2026-01-28
